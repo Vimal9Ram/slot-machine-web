@@ -1,12 +1,12 @@
-# 🎰 NEON CASINO: INTERACTIVE WEB SLOT MACHINE
+#  NEON CASINO: INTERACTIVE WEB SLOT MACHINE
 
 An interactive, browser-based slot machine game engineered with pure HTML5, CSS3, and modern Vanilla JavaScript (ES6+). Features full reel spinning mechanics, randomized payout logic, bankroll tracking, dynamic Web Audio API sound synthesis, state persistence via localStorage, and progressive rank milestones. (More changes might be added soon)!
 
-🎮 **[Play Live Demo Here](https://<YOUR-GITHUB-USERNAME>.github.io/slot-machine-web/)**
+**[Play Live Demo Here](https://<YOUR-GITHUB-USERNAME>.github.io/slot-machine-web/)**
 
 ---
 
-## 🌟 Key Features
+## Key Features
 
 - **Dynamic Reel Engine:** Smooth visual reel-spin mechanics with randomized reel payouts and win-line evaluation.
 - **Synthesized Audio Engine:** Custom spinning sounds, win chimes, and coin drop sound effects generated dynamically using the native browser **Web Audio API** (zero external MP3 assets).
@@ -18,7 +18,7 @@ An interactive, browser-based slot machine game engineered with pure HTML5, CSS3
 
 ---
 
-## 🏆 Tiered Milestone System
+## Tiered Milestone System
 
 Climb the ranks from **Rookie** to elite VIP titles as you accumulate winnings and expand your bankroll:
 
@@ -32,7 +32,7 @@ Climb the ranks from **Rookie** to elite VIP titles as you accumulate winnings a
 
 ---
 
-## 🛠️ Tech Stack & Concepts Applied
+## Tech Stack & Concepts Applied
 
 | Component           | Technology          | Core Concepts Demonstrated                                                         |
 | :------------------ | :------------------ | :--------------------------------------------------------------------------------- |
@@ -46,7 +46,7 @@ Climb the ranks from **Rookie** to elite VIP titles as you accumulate winnings a
 
 ---
 
-## 🚀 Local Setup & Installation
+##  Local Setup & Installation
 
 To run this project locally on your machine:
 
@@ -61,6 +61,6 @@ To run this project locally on your machine:
 3. **Open in browser:**
    Open `index.html` directly in your web browser, or launch it using VS Code's Live Server extension.
 
-## 📄 License
+## License
 
 This project is open source and available under the MIT License.
